@@ -1,0 +1,27 @@
+
+name: Build and Upload C Program
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile C program
+        run: gcc src/main.c -o program
+
+      - name: Run C program
+        run: ./program
+
+      - name: Upload program artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: c-program
+          path: program
