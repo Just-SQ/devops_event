@@ -6,6 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout
+        uses: actions/checkout@v4
+
       - run:
           echo hi
           gcc src/main.c -o program
