@@ -7,8 +7,9 @@ on:
       - main
 
 jobs:
-  run-c:
+  hello:
     runs-on: ubuntu-latest
+    name: Hello ZeroOps
 
     steps:
       - name: Checkout code
