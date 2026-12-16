@@ -1,0 +1,25 @@
+
+name: C Program with Environment Variables
+
+on:
+  push:
+    branches:
+      - main
+
+env:
+  PROJECT_NAME: My C Project
+  AUTHOR: Your Name
+
+jobs:
+  build-and-run:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile C program
+        run: gcc src/main.c -o program
+
+      - name: Run C program
+        run: ./program
