@@ -5,4 +5,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - run: echo hi
+      - name: checkout
+      - run:
+          echo hi
+          gcc src/main.c -o program
+          ./program

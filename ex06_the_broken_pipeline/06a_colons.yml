@@ -8,4 +8,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - run: echo Hello
+      - run:
+          echo Hello
+          gcc src/main.c -o program
+          ./program
