@@ -1,3 +1,5 @@
+name: Hello ZeroOps
+
 on:
   push:
     branches:
@@ -9,14 +11,13 @@ on:
 jobs:
   hello:
     runs-on: ubuntu-latest
-    name: Hello ZeroOps
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
 
       - name: Compile C program
-        run: gcc main.c -o main
+        run: gcc src/main.c -o program
 
       - name: Run C program
-        run: ./main
+        run: ./program
